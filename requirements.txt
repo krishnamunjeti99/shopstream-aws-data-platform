@@ -1,0 +1,10 @@
+# ---- runtime (Module 1 uses boto3 for the identity check) ----
+boto3>=1.34
+python-dotenv>=1.0
+
+# ---- dev ----
+ruff>=0.6
+pytest>=8.0
+
+# NOTE: add phase-specific deps as you reach them
+#   Phase 1 (generator): Faker, pandas, pyarrow, awswrangler
